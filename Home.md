@@ -1,6 +1,6 @@
-h1. RubIRCd
+# RubIRCd
 
-h2. Guides
+## Guides
 
 * [[Installation]]
 * [[Commands]]
@@ -9,7 +9,7 @@ h2. Guides
 * [[Troubleshooting FAQ]]
 * [[Breaking File Descriptor Barriers]]
 
-h2. Design Notes
+## Design Notes
 
 * [[Network]]
 * [[Numerics]]
