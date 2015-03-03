@@ -13,5 +13,5 @@ This will generate a SHA256 hash of the password which you will copy and paste i
 If you are using CRuby/MRI, simply issue: ruby rubircd.rb
 It is highly recommended that you set io_type to "event" in cfg/options.yml if using CRuby/MRI.
 You should also NOT run RubIRCd as the root or Administrator for security reasons.
-7. If you have any issues, please drop by #rubircd on irc.chatcube.net for support. You can also submit bug reports and support requests at http://www.rubircd.org/.
+7. If you have any issues, please drop by #rubircd on irc.rubircd.rocks for support. You can also submit bug reports and support requests at http://www.rubircd.rocks/.
 8. Enjoy!
