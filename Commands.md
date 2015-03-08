@@ -66,6 +66,17 @@
 
 * Displays local client, global client, opera, and server counts.
 
+### MEMORY &lt;subcommand&gt;
+
+* Displays memory statistics and manages garbage collection.
+
+| Subcommand | Description                     |
+|------------|---------------------------------|
+| GCOFF      | Disables garbage collection     |
+| GCON       | Enables garbage collection      |
+| GCRUN      | Requests garbage collection     |
+| STATS      | Displays memory statistics      |
+
 ### MODE &lt;channel/nick&gt; [+/-modes] [ban mask/nick/limit/key]
 
 * Displays the modes set on the specified channel, displays the umodes set on yourself, sets the modes for the channel, or sets the umodes for yourself.
