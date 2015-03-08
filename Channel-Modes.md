@@ -5,6 +5,7 @@
 | a    | is an IRC server administrator (prefix &)          |
 | b    | ban                                                |
 | f    | is channel founder (prefix ~)                      |
+| h    | is a half operator (prefix %)
 | i    | invite only                                        |
 | k    | key set                                            |
 | l    | limit set                                          |
