@@ -17,5 +17,6 @@
 * [[Why JRuby?]]
 * [[User Modes]]
 * [[Channel Modes]]
+* [[Commands to Add]]
 * [[Operator Privileges]]
 * [[Administrator Privileges]]
