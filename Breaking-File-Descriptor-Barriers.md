@@ -11,7 +11,7 @@ Now, keep in mind that there are _soft_ and _hard_ limits. The soft limit is wha
 | Show only descriptors/nofile hard limit | limit -h descriptors   | ulimit -Hn              |
 | Set new descriptors/nofile soft limit   | limit descriptors 2048 | ulimit -n 2048          |
 
-Modifying the value in this manner from the table above will only persist for the session. Once you log out of the shell, the settings revert. You need to add the appropriate line to your shell's profile to make it stick. It is important again to emphasize that you cannot exceed the hard limit. If you need more than the hard limit (currently 4096 on my system by default) allows, then read below. The hard limit should +at least+ match the value of the soft limit. This guide does not cover how to increase the system-wide limit for total file descriptors. Unless you have a bunch of other things running on your system, then the default system-wide limit should be generous enough in most cases.
+Modifying the value in this manner from the table above will only persist for the session. Once you log out of the shell, the settings revert. You need to add the appropriate line to your shell's profile to make it stick. It is important again to emphasize that you cannot exceed the hard limit. If you need more than the hard limit (currently 4096 on my system by default) allows, then read below. The hard limit should at least match the value of the soft limit. This guide does not cover how to increase the system-wide limit for total file descriptors. Unless you have a bunch of other things running on your system, then the default system-wide limit should be generous enough in most cases.
 
 ## AIX
 
