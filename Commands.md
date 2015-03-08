@@ -185,6 +185,10 @@
 
 * Displays version information for the server software running on the given server or the current server if no argument is specified.
 
+### *VHOST &lt;nick&gt; &lt;new host&gt;
+
+* Sets the virtual host of a user.
+
 ### WALLOPS &lt;message&gt;
 
 * Sends the specified message to all users who have umode +w set. Use is limited to administrators and IRC operators.
