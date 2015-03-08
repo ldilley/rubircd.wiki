@@ -11,6 +11,7 @@
 
 ## Design Notes
 
+* [[Meshing]]
 * [[Network]]
 * [[Numerics]]
 * [[User Class]]
