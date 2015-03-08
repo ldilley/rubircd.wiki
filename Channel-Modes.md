@@ -16,5 +16,3 @@
 | s    | secret/will not show up in LIST or WHOIS output    |
 | t    | only channel operators can change topic            |
 | v    | has voice/can talk in moderated channel (prefix +) |
-
-* h - halfop (prefix %) will come later
