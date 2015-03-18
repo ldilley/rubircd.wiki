@@ -10,3 +10,4 @@
 | s    | can see server messages such as kills          |
 | v    | can see client connect/quit messages (verbose) |
 | w    | can receive operwall messages                  |
+| x    | host cloaking enabled                          |
