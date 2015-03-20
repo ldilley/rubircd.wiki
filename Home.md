@@ -6,6 +6,7 @@
 * [[Commands]]
 * [[Modules]]
 * [[JVM Tuning]]
+* [[Adjusting Limits]]
 * [[Troubleshooting FAQ]]
 * [[Breaking File Descriptor Barriers]]
 
