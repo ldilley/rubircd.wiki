@@ -117,7 +117,7 @@
 
 * Changes your nick to the specified nick.
 
-### NOTICE &lt;channel/nick&gt; <message>
+### NOTICE &lt;channel/nick&gt; &lt;message&gt;
 
 * Sends a notice to the target channel or nick containing the specified message.
 
