@@ -88,7 +88,7 @@
 
 ### LIST [channel ...]
 
-* Lists channels available on the network along with the number of users, current mode(s), and the topic for each channel. This command can also accept a space-separated list of channels.
+* Lists channels available on the network along with the number of users, current modes, and the topic for each channel. This command can also accept a space-separated list of channels.
 
 ### LUSERS
 
