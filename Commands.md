@@ -86,9 +86,13 @@
 
 * Removes a local ban if only user@host is given and exists. Otherwise, three arguments are required to add a new local ban. If the duration is 0 (zero), then the ban never expires. Use is limited to administrators and IRC operators.
 
+### LIST [channel ...]
+
+* Lists channels available on the network along with the number of users, current mode(s), and the topic for each channel. This command can also accept a space-separated list of channels.
+
 ### LUSERS
 
-* Displays local client, global client, opera, and server counts.
+* Displays local client, global client, oper, and server counts.
 
 ### MEMORY &lt;subcommand&gt;
 
