@@ -10,6 +10,10 @@
 
 * Sets the user away (AFK) if a message is provided. Otherwise, marks the user as available.
 
+### BROADCAST &lt;message&gt;
+
+* Sends a broadcast message to all users connected to the network. This is useful to advise users of upcoming server maintenance and other events. This command is limited to administrators and services.
+
 ### CAP &lt;subcommand&gt; [:][space-separated capabilities]
 
 * Lists server capabilities for client extensions such as NAMESX, TLS, and UHNAMES. If sending multiple capabilities, the list must be preceded by a ':' and all capabilities separated by a space.
@@ -30,9 +34,29 @@
 
 * Kills the server if the correct password is provided. This command can only be used by administrators.
 
+### FJOIN &lt;nick&gt; &lt;channel&gt;
+
+* Forces the given nick to join the given channel. This command is limited to administrators and services.
+
+### FNICK &lt;nick&gt; &lt;new nick&gt;
+
+* Forces a nick change to the given new nick. This command is limited to administrators and services.
+
+### FPART &lt;nick&gt; &lt;channel&gt;
+
+* Forces the given nick to leave the given channel. This command is limited to administrators and services.
+
+### FQUIT &lt;nick&gt; [optional quit message]
+
+* Forces the given nick to quit the server with an optional quit message. This command is limited to administrators and services.
+
 ### *GLINE &lt;user@host&gt; [duration in hours] [reason]
 
 * Removes a global ban if only user@host is given and exists. Otherwise, three arguments are required to add a new global ban. If the duration is 0 (zero), then the ban never expires. Use is limited to administrators and IRC operators.
+
+### IJOIN &lt;channel&gt;
+
+* Join a channel as an invisible user. You are undetectable by regular users and operators. This command is limited to administrators. Only other administrators can see users who use IJOIN to join channels.
 
 ### INFO [server]
 
@@ -177,6 +201,10 @@
 
 * Returns the hostname of the specified nick or hostnames for a group of space-separated nicks.
 
+### USERIP &lt;nick&gt; [nick ...]
+
+* Returns the IP address of the specified nick or IP addresses for a group of space-separated nicks. This command is limited to operators and administrators.
+
 ### USERS
 
 * Shows local and global client counts.
@@ -185,13 +213,21 @@
 
 * Displays version information for the server software running on the given server or the current server if no argument is specified.
 
-### *VHOST &lt;nick&gt; &lt;new host&gt;
+### VHOST &lt;nick&gt; &lt;new host&gt;
 
 * Sets the virtual host of a user.
+
+### WALLCHOPS &lt;channel&gt; &lt;message&gt;
+
+* Sends the specified message to all channel operators in the specified channel.
 
 ### WALLOPS &lt;message&gt;
 
 * Sends the specified message to all users who have umode +w set. Use is limited to administrators and IRC operators.
+
+### WALLVOICES &lt;channel&gt; &lt;message&gt;
+
+* Sends the specified message to all voiced users in the specified channel.
 
 ### WHO &lt;pattern&gt; [o]
 
