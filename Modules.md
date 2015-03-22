@@ -7,11 +7,11 @@ RubIRCd is extensible via the use of dynamic loadable modules. Modules improve s
 * MODRELOAD &lt;module&gt; - reloads a module
 * MODUNLOAD &lt;module&gt; - unloads a module
 
-All modules live under the modules/ subdirectory. The naming convention for the file is: &lt;module&gt;.rb. The module name must be all lowercase for the file name. Our sample module looks like this:
+All modules live under the _modules/_ subdirectory. The naming convention for the file is: _&lt;module&gt;.rb_. The module name must be all lowercase for the file name. Our sample module looks like this:
 
 <pre>
 module Contributed
-  # Include a description of what your module does here
+  # This is just an example module
   class Example
     def initialize
       @command_name = 'example'
@@ -64,4 +64,4 @@ Lastly, remove the command alias from the server command map using the plugin_fi
     end
 </pre>
 
-You can then load your module by issuing _/modload &lt;module&gt;_.  Verify that the module has been loaded by using _/modlist_.
+You can then load your module by issuing _/modload &lt;module&gt;_. If you want to load your module automatically when the server starts, add it to _cfg/modules.yml_. Verify that the module has been loaded by using _/modlist_.
