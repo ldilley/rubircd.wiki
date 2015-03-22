@@ -167,7 +167,7 @@
 
 ### REHASH [item]
 
-* Reloads various configuration files and the MotD. If no argument is specified, options.yml is reloaded.
+* Reloads various configuration files and the MotD. If no argument is specified, options.yml is reloaded. Use is limited to administrators and IRC operators. IRC operators are not able to reload modules however.
 
 | Item    | Description         |
 |---------|---------------------|
