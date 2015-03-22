@@ -11,10 +11,11 @@ All modules live under the modules/ subdirectory. The naming convention for the 
 
 <pre>
 module Contributed
+  # Include a description of what your module does here
   class Example
-    def initialize()
-      @command_name = "example"
-      @command_proc = Proc.new() { |user, args| on_example(user, args) }
+    def initialize
+      @command_name = 'example'
+      @command_proc = proc { |user, args| on_example(user, args) }
     end
 
     def plugin_init(caller)
@@ -25,12 +26,10 @@ module Contributed
       caller.unregister_command(@command_name)
     end
 
-    def command_name
-      @command_name
-    end
+    attr_reader :command_name
 
     def on_example(user, args)
-      Network.send(user, "This is a test.")
+      Network.send(user, "This is a test. You sent: #{args}")
     end
   end
 end
@@ -40,10 +39,10 @@ Contributed::Example.new
 All modules should have a unique class and command name. You can also specify the category of the module with the **module** keyword. There are three types of modules: **Standard** (core), **Optional** (part of the distribution, but not core), and **Contributed** (user created). Other methods can be defined within the module class and called as needed. For example, if you need to open a file and read in its contents on module load, you could call said method in plugin_init() after the command has been registered. If you are writing to a file in the trigger method, you can also flush any writes and close your file handle in plugin_finish() as another example. Additionally, you can specify command aliases (like OPERWALL is to WALLOPS) by adding an instance variable named _@command_alias_ with a value of your alias as a string in the module's initialize method. It would look like this:
 
 <pre>
-    def initialize()
-      @command_name = "example"
-      @command_alias = "sample"
-      @command_proc = Proc.new() { |user, args| on_example(user, args) }
+    def initialize
+      @command_name = 'example'
+      @command_alias = 'sample'
+      @command_proc = proc { |user, args| on_example(user, args) }
     end
 </pre>
 
