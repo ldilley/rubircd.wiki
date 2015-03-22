@@ -153,6 +153,10 @@
 
 * Sends the specified message to the target channel or nick.
 
+### PROTOCTL &lt;extension&gt; [extension ...]
+
+* Handles legacy client extensions like NAMESX and UHNAMES. Newer clients should be using CAP to enable similar features.
+
 ### QLINE &lt;nick&gt; [duration in hours] [reason]
 
 * Removes a local nick reservation (quarantine) if only nick is given and exists. Otherwise, three arguments are required to add a new local nick reservation. If the duration is 0 (zero), then the reservation never expires. Use is limited to administrators.
@@ -160,6 +164,21 @@
 ### QUIT [reason]
 
 * Exits from the server with optional reason.
+
+### REHASH [item]
+
+* Reloads various configuration files and the MotD. If no argument is specified, options.yml is reloaded.
+
+| Item    | Description         |
+|---------|---------------------|
+| *glines | Reloads glines.yml  |
+| modules | Reloads modules.yml |
+| motd    | Reloads motd.txt    |
+| opers   | Reloads opers.yml   |
+| options | Reloads options.yml |
+| qlines  | Reloads qlines.yml  |
+| vhosts  | Reloads vhosts.yml  |
+| zlines  | Reloads zlines.yml  |
 
 ### RESTART &lt;password&gt;
 
@@ -239,7 +258,11 @@
 
 ### WHOIS &lt;nick&gt;
 
-* Shows information about the specified nick. Private (+p) and secret (+s) channels are not returned unless the issuer is an administrator or IRC operator or is in the same channel as the target.
+* Shows information about the specified nick. Private (+p) and secret (+s) channels are not returned unless the issuer is an administrator, an IRC operator, or is in the same channel as the target.
+
+### WHOWAS &lt;nick&gt;
+
+* Returns the history for the given nick. Nick history is created each time a user changes their nickname from the target nick.
 
 ### ZLINE &lt;IP address&gt; [duration in hours] [reason]
 
