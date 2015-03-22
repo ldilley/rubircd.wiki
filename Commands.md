@@ -115,7 +115,7 @@
 
 ### NAMES &lt;channel&gt;
 
-* Shows a list of nicknames on the specified channel. If the channel is secret (+s), you must be an administrator or IRC operator or be in the channel to obtain the list.
+* Shows a list of nicknames on the specified channel. If the channel is secret (+s), you must be an administrator, an IRC operator, or be in the channel to obtain the list.
 
 ### NICK &lt;new nick&gt;
 
