@@ -4,7 +4,7 @@ To get started with your new server, follow these steps:
 
 1. Modify cfg/options.yml to your liking.
 2. If you want to enable SSL support, use the create_certificate.sh script under the tools/ directory and follow the prompts. This script will work under Linux, UNIX, and Cygwin. If you are running Windows, you can download Cygwin and install OpenSSL or you can download the OpenSSL binaries/compile from source and run the following command: <pre>openssl req -x509 -nodes -newkey rsa:1024 -keyout key.pem -out cert.pem -days 365</pre>
-Follow the prompts to generate your certificate. Both the key.pem and cert.pem files should be moved to the cfg/ directory.
+Follow the prompts to generate your certificate. Both the key.pem and cert.pem files should be moved to the cfg/ directory. You can optionally include a certificate authority file named "ca.pem" under the same directory.
 3. Modify cfg/motd.txt to your liking.
 4. Generate a password hash for your administrative account using tools/create_password.rb. You just need to run it and provide your desired password in plaintext. An example is: <pre>ruby tools/create_password.rb s3cr3t!</pre>
 This will generate a SHA256 hash of the password which you will copy and paste into cfg/opers.yml.
